@@ -50,6 +50,8 @@ Ajuste a porta se a aplicação estiver usando outra.
 | GET | `/jogos/status` | Retorna uma mensagem indicando que a API está funcionando |
 | POST | `/jogos` | Cadastra um jogo e rejeita IDs repetidos |
 | GET | `/jogos/{id}` | Busca um jogo pelo ID; retorna 404 se não existir |
+| PUT | `/jogos/{id}` | Atualiza os dados de um jogo existente |
+| DELETE | `/jogos/{id}` | Remove um jogo pelo ID |
 
 ==================================================================
 
